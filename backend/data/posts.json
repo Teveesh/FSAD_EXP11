@@ -1,0 +1,5 @@
+[
+  {"id": 101, "title": "Hello API", "body": "This post is served from Java backend."},
+  {"id": 102, "title": "Fetch vs Axios", "body": "Both can call REST APIs; Axios has interceptors."},
+  {"id": 103, "title": "Local JSON", "body": "Great for quick demos and offline UI."}
+]
